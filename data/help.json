@@ -1,0 +1,558 @@
+{
+ "guides": [
+  {
+   "id": "6b221de2f7620aa55bd13003",
+   "title": "Dựng tủ bếp dưới 800 hai cánh",
+   "summary": "Từ lúc mở bảng AIC đến khi có một tủ bếp dưới rộng 800, hai cánh, đã lưu vào Thư viện. Khoảng 2 phút.",
+   "category": "Bắt đầu",
+   "position": 0,
+   "video_url": "",
+   "step_count": 8,
+   "cover_url": "images/6b221dcef7620aa55bd12ffb.png",
+   "steps": [
+    {
+     "title": "Mở bảng AIC Cabinet Pro, chọn Tủ dưới",
+     "body": "Mở bảng AIC Cabinet Pro (biểu tượng AIC trên thanh công cụ SketchUp).\nỞ tab Tủ, mục CÔNG CỤ HỘP, bấm Tủ dưới.\n- Tủ dưới có sẵn khổ chuẩn: rộng 600, cao 820, sâu 560, có chân lùi.\n- Tủ treo, Tủ cao cũng làm giống hệt, chỉ khác khổ mặc định.",
+     "image_url": "images/6b221dcef7620aa55bd12ffb.png"
+    },
+    {
+     "title": "Rê chuột vào vùng vẽ rồi bấm để đặt",
+     "body": "Khung tủ xem trước (màu xanh) bám theo chuột.\nGóc sau – trái – dưới của tủ nằm ở con trỏ: rê sát góc tường hoặc mép tủ bên cạnh để bắt điểm.\nBấm chuột trái một lần để đặt. Bấm Esc nếu muốn huỷ.",
+     "image_url": "images/6b221dcff7620aa55bd12ffc.png"
+    },
+    {
+     "title": "Tủ đã được dựng đủ tấm",
+     "body": "Plugin dựng sẵn hồi trái, hồi phải, đáy, nóc, hậu và chân lùi theo khổ 600 × 820 × 560.\nTên tủ (VD: P-1713) được đánh tự động để dùng khi xuất danh sách chi tiết.",
+     "image_url": "images/6b221dcff7620aa55bd12ffd.png"
+    },
+    {
+     "title": "Đổi kích thước trong Thuộc tính",
+     "body": "1. Bấm Thuộc tính trên bảng AIC.\n2. Bấm vào tủ trong vùng vẽ để chọn.\n3. Ở thẻ Kích thước, sửa R (rộng) thành 800. C là cao, S là sâu.\n4. Bấm Áp dụng.",
+     "image_url": "images/6b221dcff7620aa55bd12ffe.png"
+    },
+    {
+     "title": "Tủ tự dựng lại theo khổ mới",
+     "body": "Mọi tấm tự co giãn theo kích thước mới: tủ giờ rộng 800.\nHậu, đáy, nóc và cút nối được tính lại, không cần sửa tay từng tấm.",
+     "image_url": "images/6b221dcff7620aa55bd12fff.png"
+    },
+    {
+     "title": "Thêm cánh cửa",
+     "body": "1. Gõ \"cánh\" vào ô tìm công cụ (hoặc bấm Ctrl+K).\n2. Bấm Cánh cửa.\n3. Rê chuột vào lòng tủ: khoang sáng xanh là chỗ sẽ gắn cánh. Bấm một lần để chọn tủ, bấm lần nữa để tạo cánh.\n- Giữ Shift khi bấm để gộp nhiều khoang vào một bộ cánh.",
+     "image_url": "images/6b221dcff7620aa55bd13000.png"
+    },
+    {
+     "title": "Tủ hoàn chỉnh với hai cánh",
+     "body": "Khoang rộng 800 nên plugin tự chia thành hai cánh, chừa khe hở theo cài đặt.\nBản lề và khoan lỗ bản lề được thêm khi xuất CNC.",
+     "image_url": "images/6b221dd0f7620aa55bd13001.png"
+    },
+    {
+     "title": "Lưu tủ vào Thư viện để dùng lại",
+     "body": "1. Chọn tủ, bấm Thư viện trên bảng AIC rồi bấm Lưu lựa chọn.\n2. Đặt tên dễ tìm, VD: Tủ bếp dưới 800 hai cánh.\n3. Chọn Nhóm (VD: Tủ bếp dưới) để lọc nhanh sau này.\n4. Bấm Lưu, rồi bấm Enter để chụp ảnh đại diện.\n- Lần sau mở Thư viện, bấm vào ảnh là cầm tủ ra đặt ngay.",
+     "image_url": "images/6b221dd0f7620aa55bd13002.png"
+    }
+   ]
+  },
+  {
+   "id": "6b22a3cc7c8390b9202e0ce5",
+   "title": "Tủ cao, tủ treo, tủ tổng quát và đổi cỡ tủ",
+   "summary": "Ba loại tủ còn lại trong mục CÔNG CỤ HỘP và cách kéo tay nắm để đổi rộng, cao, sâu của một tủ đã đặt.",
+   "category": "Dựng tủ",
+   "position": 10,
+   "video_url": "",
+   "step_count": 4,
+   "cover_url": "images/6b22a3cc7c8390b9202e0ce1.png",
+   "steps": [
+    {
+     "title": "Tủ cao: đặt một tủ kịch trần",
+     "body": "Ở tab Tủ, mục CÔNG CỤ HỘP, bấm Tủ cao rồi bấm một điểm trong vùng vẽ.\n- Khổ mặc định: rộng 600, sâu 560, cao 2100, có chân lùi giống tủ dưới.\n- Điểm bấm là góc sau – trái – dưới của tủ: rê sát góc tường hoặc mép tủ bên cạnh để bắt điểm.",
+     "image_url": "images/6b22a3cc7c8390b9202e0ce1.png"
+    },
+    {
+     "title": "Tủ treo: đặt tủ trên cao, cạnh tủ cao",
+     "body": "Bấm Tủ treo, rê chuột lên mặt hông của tủ cao ở độ cao muốn treo rồi bấm.\n- Khổ mặc định: rộng 600, sâu 320, cao 720, không có chân.\n- Nếu đặt nhầm cao độ, chọn tủ và dùng lệnh Move (M) của SketchUp kéo theo trục xanh dương (lên/xuống).",
+     "image_url": "images/6b22a3cc7c8390b9202e0ce2.png"
+    },
+    {
+     "title": "Tủ tổng quát: hộp trống để tự chia",
+     "body": "Tủ tổng quát dựng một hộp chỉ có hồi, nóc, đáy, hậu theo khổ trong Cài đặt (mặc định 800 × 560 × 1200).\nDùng khi làm kệ, tủ giày, tủ áo… rồi tự thêm tấm ngăn, kệ, cánh bằng các công cụ ở bài sau.",
+     "image_url": "images/6b22a3cc7c8390b9202e0ce3.png"
+    },
+    {
+     "title": "Đổi cỡ tủ bằng tay nắm",
+     "body": "1. Bấm Đổi cỡ tủ, rồi bấm vào tủ muốn sửa: tủ viền đỏ và hiện 6 tay nắm.\n2. Tay nắm đỏ đổi chiều rộng, xanh lá đổi chiều sâu, xanh dương đổi chiều cao.\n3. Bấm một tay nắm, gõ kích thước mới (vd 900) rồi Enter — hoặc kéo chuột rồi bấm lần nữa.\n- Mặt đối diện đứng yên; mọi tấm bên trong tự co giãn theo.\n- Bấm chỗ trống để bỏ chọn, Esc để thoát công cụ.",
+     "image_url": "images/6b22a3cc7c8390b9202e0ce4.png"
+    }
+   ]
+  },
+  {
+   "id": "6b22a44d7c8390b9202e0ceb",
+   "title": "Tủ góc chữ L và tủ cong bo góc",
+   "summary": "Đặt tủ góc chữ L cho góc bếp, tủ cong làm tủ đầu hồi, rồi chỉnh hình dạng góc và bán kính bo trong Thuộc tính.",
+   "category": "Dựng tủ",
+   "position": 20,
+   "video_url": "",
+   "step_count": 4,
+   "cover_url": "images/6b22a44d7c8390b9202e0ce7.png",
+   "steps": [
+    {
+     "title": "Tủ góc: bấm một lần ở góc tường",
+     "body": "Ở tab Tủ, mục CÔNG CỤ HỘP, bấm Tủ góc rồi bấm vào góc tường trong vùng vẽ.\n- Khổ mặc định: 900 × 900, cao 720, hai cánh sâu 560.\n- Khung xanh lá xem trước bám theo chuột; điểm bấm là góc sau – trái – dưới.",
+     "image_url": "images/6b22a44d7c8390b9202e0ce7.png"
+    },
+    {
+     "title": "Chỉnh tủ góc trong Thuộc tính",
+     "body": "1. Bấm Thuộc tính rồi bấm vào tủ góc.\n2. Loại góc: chữ L (cắt vát) hoặc các kiểu khác; Hand: góc trái hay góc phải.\n3. Độ sâu cánh bên / cánh sau: thường bằng độ sâu tủ dưới hai bên (560).\n4. Bấm Áp dụng: tủ dựng lại theo số mới.\n- Các tab Interior, Mặt trước, Thanh giằng, Chân hắt chỉnh phần bên trong và mặt trước.",
+     "image_url": "images/6b22a44d7c8390b9202e0ce8.png"
+    },
+    {
+     "title": "Tủ cong: tủ đầu hồi bo tròn",
+     "body": "Bấm Tủ cong rồi bấm một điểm để đặt.\n- Khổ mặc định: rộng 300, sâu 600, cao 1200, góc trước – phải bo R100.\n- Thường đặt ở đầu dãy tủ bếp hoặc đầu tủ áo cho mềm góc.",
+     "image_url": "images/6b22a44d7c8390b9202e0ce9.png"
+    },
+    {
+     "title": "Chỉnh góc bo trong Thuộc tính",
+     "body": "1. Trục uốn: V (đứng), D (sâu) hoặc H (ngang) — hướng của mặt cong.\n2. Bấm vào chấm tròn ở góc trên sơ đồ để bật/tắt bo góc đó (góc đỏ là góc đang bo).\n3. Bán kính góc: gõ số mm.\n4. Bấm Áp dụng.\n- Tấm cong được tính dài trải phẳng sẵn để xuất CNC (xem bài Trải tấm cong).",
+     "image_url": "images/6b22a44d7c8390b9202e0cea.png"
+    }
+   ]
+  },
+  {
+   "id": "6b22a5f77c8390b9202e0cf3",
+   "title": "Chia khoang: tấm ngăn, ngăn kéo, kệ, thanh treo",
+   "summary": "Từ một hộp trống 1000 × 2000 làm thành tủ áo: chia 3 khoang bằng tấm cố định, thêm 2 ngăn kéo, kệ di động và thanh treo đồ.",
+   "category": "Chia khoang",
+   "position": 30,
+   "video_url": "",
+   "step_count": 6,
+   "cover_url": "images/6b22a5f77c8390b9202e0ced.png",
+   "steps": [
+    {
+     "title": "Thêm tấm ngăn cố định",
+     "body": "1. Bấm Thêm tấm ngăn (tab Tủ, mục CÔNG CỤ TẤM).\n2. Bấm vào mặt đáy bên trong tủ: tấm mới nằm song song với mặt đó, mũi tên xanh cho biết khoảng lệch.\n3. Gõ khoảng cách (vd 700) rồi Enter. Gõ /3 rồi Enter để chia đều 3.\n- Bấm mặt hông thay vì mặt đáy để đặt vách đứng.\n- Tab đổi giữa tấm thật và tấm rỗng (chỉ chia khoang, không ra tấm).",
+     "image_url": "images/6b22a5f77c8390b9202e0ced.png"
+    },
+    {
+     "title": "Tủ đã chia thành 3 khoang",
+     "body": "Lặp lại từ mặt trên của tấm vừa đặt (gõ 600) để có 3 khoang: dưới 700, giữa 600, trên còn lại.\nMỗi khoang là một ô riêng để gắn ngăn kéo, kệ, cánh, thanh treo.",
+     "image_url": "images/6b22a5f77c8390b9202e0cee.png"
+    },
+    {
+     "title": "Ngăn kéo: bấm vào khoang",
+     "body": "Ở mục CHIA KHOANG, bấm Ngăn kéo rồi bấm vào khoang dưới.\nPlugin dựng hộc ngăn kéo (hồi, hậu, đáy) và mặt ngăn kéo phủ kín khoang, đã trừ khe hở theo Cài đặt.",
+     "image_url": "images/6b22a5f77c8390b9202e0cef.png"
+    },
+    {
+     "title": "Chia thành nhiều ngăn kéo",
+     "body": "Bấm Thuộc tính rồi bấm vào mặt ngăn kéo.\n1. Kiểu chia: Đơn, 2, 3 hoặc 4 bằng nhau.\n2. Bấm Áp dụng.\n- Tab Mặt cánh: kiểu mặt, tay nắm; tab Hộp ngăn kéo: ray, độ sâu hộc.\n- Kiểu: Onset (mặt phủ ngoài) hoặc Inset (mặt lọt lòng).",
+     "image_url": "images/6b22a5f77c8390b9202e0cf0.png"
+    },
+    {
+     "title": "Kệ di động",
+     "body": "Bấm Kệ rồi bấm vào khoang giữa: plugin rải kệ đều trong khoang (khoảng cách theo Cài đặt).\nKệ di động không chia khoang — khác với Thêm tấm ngăn. Muốn xoá bớt, dùng Xóa tấm.",
+     "image_url": "images/6b22a5f77c8390b9202e0cf1.png"
+    },
+    {
+     "title": "Thanh treo đồ",
+     "body": "Bấm Thanh treo đồ rồi bấm vào khoang trên: thanh treo đặt sát dưới nóc khoang, chừa khoảng cho móc áo.\n- Thanh giằng và Mộng nửa dùng cho tủ bếp dưới (xem bài Công cụ tấm).\n- Ngăn kéo trong đặt sau cánh cửa (xem bài Cánh cửa).",
+     "image_url": "images/6b22a5f77c8390b9202e0cf2.png"
+    }
+   ]
+  },
+  {
+   "id": "6b22a6877c8390b9202e0cfa",
+   "title": "Cánh cửa, ngăn kéo trong và mở thử",
+   "summary": "Gắn cánh cửa vào khoang, đổi kiểu cánh (phủ ngoài, lọt trong, trượt), đặt ngăn kéo trong và mở cửa/ngăn kéo để kiểm tra.",
+   "category": "Chia khoang",
+   "position": 40,
+   "video_url": "",
+   "step_count": 5,
+   "cover_url": "images/6b22a6877c8390b9202e0cf5.png",
+   "steps": [
+    {
+     "title": "Cánh cửa: bấm vào khoang",
+     "body": "Ở mục CHIA KHOANG, bấm Cánh cửa rồi bấm vào khoang muốn có cánh.\n- Khoang rộng (vd 1000) tự chia thành 2 cánh; khoang hẹp ra 1 cánh.\n- Khe hở giữa các cánh và mép tủ lấy theo Cài đặt.\n- Giữ Shift khi bấm để gộp nhiều khoang vào một bộ cánh.",
+     "image_url": "images/6b22a6877c8390b9202e0cf5.png"
+    },
+    {
+     "title": "Đổi kiểu cánh trong Thuộc tính",
+     "body": "Bấm Thuộc tính rồi bấm vào cánh.\n1. Loại cánh: Phủ ngoài, Lọt trong hoặc Trượt.\n2. Kết cấu: tấm gỗ, khung kính…\n3. Phủ ngoài: Toàn phần (phủ kín hồi) hoặc Nửa (hai tủ cạnh nhau dùng chung hồi).\n4. Mẫu cánh: chọn mẫu soi/phào có sẵn.\n5. Bấm Áp dụng.\n- Tab Bản lề: số bản lề, khoảng cách, hướng mở trái/phải.",
+     "image_url": "images/6b22a6877c8390b9202e0cf6.png"
+    },
+    {
+     "title": "Mở cửa / ngăn kéo để xem bên trong",
+     "body": "Ở tab Hiển thị, bấm Mở cửa / ngăn kéo rồi bấm vào từng cánh hoặc mặt ngăn kéo: cánh xoay mở theo bản lề, ngăn kéo kéo ra.\nBấm lại lần nữa để đóng. Dùng để kiểm tra va chạm và chụp ảnh cho khách.",
+     "image_url": "images/6b22a6877c8390b9202e0cf7.png"
+    },
+    {
+     "title": "Ngăn kéo trong (sau cánh)",
+     "body": "Bấm Ngăn kéo trong rồi bấm vào khoang: plugin thêm tấm đệm hai bên (để ray tránh bản lề) và hộc kéo lùi vào trong, không có mặt ngăn kéo.\nSau đó gắn Cánh cửa cho khoang để che bên ngoài.",
+     "image_url": "images/6b22a6877c8390b9202e0cf8.png"
+    },
+    {
+     "title": "Kéo thử ngăn kéo trong",
+     "body": "Dùng Mở cửa / ngăn kéo bấm vào hộc để kéo ra, kiểm tra hộc không chạm cánh và bản lề.",
+     "image_url": "images/6b22a6877c8390b9202e0cf9.png"
+    }
+   ]
+  },
+  {
+   "id": "6b22a7327c8390b9202e0d03",
+   "title": "Công cụ tấm: thêm, di chuyển, sửa, chia, xoá tấm",
+   "summary": "Các thao tác trên từng tấm của tủ: vách đứng, dời vị trí chính xác, đổi tên và độ dày, chia tấm hậu, xoá tấm, lưới mộng nửa và thanh giằng.",
+   "category": "Công cụ tấm",
+   "position": 50,
+   "video_url": "",
+   "step_count": 7,
+   "cover_url": "images/6b22a9307c8390b9202e0d1f.png",
+   "steps": [
+    {
+     "title": "Vách đứng chia đôi tủ",
+     "body": "Bấm Thêm tấm ngăn, bấm vào mặt trong của hông tủ: tấm mới đứng song song với hông.\nGõ /2 rồi Enter để chia đều 2 khoang (hoặc gõ số mm tính từ hông).",
+     "image_url": "images/6b22a9307c8390b9202e0d1f.png"
+    },
+    {
+     "title": "Di chuyển tấm tới vị trí chính xác",
+     "body": "Bấm Di chuyển tấm, bấm vào vách để giữ (vách tô đỏ, hiện khe hai bên).\nGõ vị trí mới tính từ phía tham chiếu (vd 300) rồi Enter; gõ +50 / -50 để dời tương đối.\n- Tab đổi phía tham chiếu (trái/phải). Esc để huỷ.",
+     "image_url": "images/6b22a9307c8390b9202e0d20.png"
+    },
+    {
+     "title": "Thuộc tính tấm",
+     "body": "Bấm Thuộc tính tấm rồi bấm vào tấm.\n1. Tên tấm: tên hiện trên danh sách chi tiết và tem nhãn.\n2. Độ dày: đổi riêng tấm này (vd 25 cho vách chịu lực).\n3. Tắt tự dán nẹp cạnh / tự thêm cút nối nếu muốn làm tay.\n4. Bấm Áp dụng.\n- Đổi cỡ tấm dùng tay nắm giống Đổi cỡ tủ, nhưng chỉ cho một tấm.",
+     "image_url": "images/6b22a9307c8390b9202e0d21.png"
+    },
+    {
+     "title": "Chia tấm (vd tấm hậu quá khổ ván)",
+     "body": "Bấm Chia tấm rồi bấm vào tấm cần chia, cửa sổ Chia tấm mở ra.\n1. Kiểu chia: Mặt phẳng, Độ dày hoặc Khung.\n2. Hướng: Dọc hoặc Ngang.\n3. Khe, số lần chia, quy tắc: 1:1 chia đều; 1:2 theo tỷ lệ; (200):* cắt 200 rồi chia phần còn lại.\n4. Bấm Áp dụng. Mỗi lần chia là một bước Undo (Ctrl+Z).",
+     "image_url": "images/6b22a9307c8390b9202e0d22.png"
+    },
+    {
+     "title": "Xoá tấm",
+     "body": "Bấm Xóa tấm rồi bấm vào tấm muốn bỏ (vách, kệ, thanh giằng…). Khoang hai bên tự gộp lại.\nCác tấm khung (hồi, nóc, đáy) không xoá được bằng công cụ này — tắt chúng trong Thuộc tính tủ, tab Khung & hậu.",
+     "image_url": "images/6b22a9307c8390b9202e0d23.png"
+    },
+    {
+     "title": "Mộng nửa: lưới ô ghép chéo",
+     "body": "Bấm Mộng nửa rồi bấm vào một khoang: plugin dựng lưới vách đứng và kệ ngang ghép mộng nửa (xẻ rãnh lồng vào nhau).\nTrong Thuộc tính chọn chế độ Tự do / Bước / Chia đều và kiểu phủ (Dọc phủ ngang hoặc Ngang phủ dọc). Dùng cho kệ rượu, kệ ô vuông.",
+     "image_url": "images/6b22a9307c8390b9202e0d24.png"
+    },
+    {
+     "title": "Thanh giằng cho tủ bếp dưới",
+     "body": "Bấm Thanh giằng rồi bấm vào một khoang: thêm thanh giằng giữa phía trước (vd tủ bếp dưới có ngăn kéo trên).\nTrong Thuộc tính của thanh giằng chọn hiển thị Thanh gỗ hoặc Thanh Gola, thanh trên (A) / dưới (B), sâu, dày.",
+     "image_url": "images/6b22a9307c8390b9202e0d25.png"
+    }
+   ]
+  },
+  {
+   "id": "6b22a7de7c8390b9202e0d0a",
+   "title": "Bộ tấm: tạo tấm rời, mặt bàn bếp, tạo bộ",
+   "summary": "Tab Bộ tấm: đặt tấm kệ / hông / hậu rời, biến khối vẽ tay thành tấm, phủ mặt bàn bếp lên dãy tủ, đổi kích thước tấm và gom nhiều tủ thành một bộ.",
+   "category": "Bộ tấm",
+   "position": 60,
+   "video_url": "",
+   "step_count": 5,
+   "cover_url": "images/6b22a7ec7c8390b9202e0d0c.png",
+   "steps": [
+    {
+     "title": "Nhóm Tạo tấm",
+     "body": "Mở tab Bộ tấm ở thanh trái. Nhóm TẠO TẤM có:\n- Tấm kệ, Hông, Hậu: đặt một tấm rời vào mô hình (không cần nằm trong tủ).\n- Mặt thành tấm: bấm vào một khối/nhóm vẽ tay để chuyển nó thành tấm của plugin (có vật liệu, nẹp, xuất CNC được).\nVí dụ: hai tủ dưới 600 đặt cạnh nhau.",
+     "image_url": "images/6b22a7ec7c8390b9202e0d0c.png"
+    },
+    {
+     "title": "Mặt bàn bếp phủ dãy tủ",
+     "body": "Chọn các tủ dưới (bấm giữ Ctrl hoặc quét chọn), rồi bấm Mặt bàn bếp.\nPlugin đặt một mặt bàn liền 20 mm lên trên, dư ra phía trước 20 mm (ví dụ 1200 × 580 cho hai tủ 600 sâu 560).",
+     "image_url": "images/6b22a7ec7c8390b9202e0d0d.png"
+    },
+    {
+     "title": "Tấm hông rời (ốp đầu dãy)",
+     "body": "Bấm Hông rồi bấm vào vị trí cần đặt: một tấm đứng 600 × 600 × 20 xuất hiện. Dùng Move của SketchUp để kê sát đầu dãy tủ làm tấm ốp.",
+     "image_url": "images/6b22a7ec7c8390b9202e0d0e.png"
+    },
+    {
+     "title": "Đổi kích thước tấm",
+     "body": "Bấm Đổi kích thước rồi bấm vào tấm: các ô vuông hiện ở cạnh tấm (đỏ: chiều dài, xanh: chiều rộng).\nBấm một ô, kéo chuột hoặc gõ kích thước mới rồi Enter (vd 840 để ốp cao bằng mặt bàn).",
+     "image_url": "images/6b22a7ec7c8390b9202e0d0f.png"
+    },
+    {
+     "title": "Tạo bộ và Bỏ nhóm",
+     "body": "Chọn các tủ và tấm muốn đi cùng nhau rồi bấm Tạo bộ: chúng gộp thành một bộ (OrcaSet), di chuyển / sao chép / lưu thư viện như một khối.\nBỏ nhóm: chọn bộ rồi bấm để tách lại thành từng tủ như cũ.",
+     "image_url": "images/6b22a7ec7c8390b9202e0d10.png"
+    }
+   ]
+  },
+  {
+   "id": "6b22a9077c8390b9202e0d17",
+   "title": "Thiết kế tấm: bo tròn, khía góc, dải LED",
+   "summary": "Tạo hình cho từng tấm: bo tròn góc theo bán kính, khía góc né cột / ống, thêm dải LED có rãnh âm, sao chép kiểu sang tấm khác và sửa trực tiếp tài liệu tấm trong Thiết kế nâng cao.",
+   "category": "Thiết kế tấm",
+   "position": 70,
+   "video_url": "",
+   "step_count": 6,
+   "cover_url": "images/6b22be8a7c8390b9202e0d27.png",
+   "steps": [
+    {
+     "title": "Bo tròn góc: chọn tấm",
+     "body": "Bấm Bo tròn góc (nhóm THIẾT KẾ TẤM, tab Tủ) rồi bấm vào tấm. Bốn góc tấm hiện ô vuông xanh.",
+     "image_url": "images/6b22be8a7c8390b9202e0d27.png"
+    },
+    {
+     "title": "Bo tròn góc: chọn góc, gõ bán kính",
+     "body": "Bấm vào ô của góc cần bo, gõ bán kính (vd 100) rồi Enter.\nĐường bo đi theo tấm khi xuất CNC (cắt cong), nẹp cạnh chạy theo cung.",
+     "image_url": "images/6b22be8a7c8390b9202e0d28.png"
+    },
+    {
+     "title": "Khía góc",
+     "body": "Bấm Khía góc, bấm vào tấm rồi bấm vào góc cần khía. Kéo chuột vào trong, hoặc gõ kích thước rồi Enter: gõ 60 cho khía vuông 60, gõ rộng;sâu (vd 60;40) cho khía lệch.\nDùng để né cột, ống nước, chân tường.",
+     "image_url": "images/6b22be8a7c8390b9202e0d29.png"
+    },
+    {
+     "title": "Thêm dải LED",
+     "body": "Bấm Thêm dải LED:\n1. Bấm vào tấm.\n2. Bấm cạnh mà dải chạy dọc theo.\n3. Rê chuột để đặt khoảng cách từ cạnh, hoặc gõ số (vd 50) rồi Enter.\nEsc để chọn lại tấm khác.",
+     "image_url": "images/6b22be8b7c8390b9202e0d2a.png"
+    },
+    {
+     "title": "Kết quả, Thuộc tính LED và Sao chép kiểu",
+     "body": "Dải LED tạo rãnh âm trên tấm (xuất ra máy CNC) và vùng sáng màu đỏ để xem hướng chiếu.\n- Thuộc tính LED: bấm vào dải đã đặt để đổi khoảng cách từ cạnh, mặt A/B, rộng/sâu rãnh, khoảng hở đầu/cuối, màu ánh sáng, lỗ khoan đi dây, hoặc xoá dải.\n- Sao chép kiểu: bấm một tấm nguồn, rồi bấm các tấm đích để chép kiểu tấm sang.",
+     "image_url": "images/6b22be8b7c8390b9202e0d2b.png"
+    },
+    {
+     "title": "Thiết kế nâng cao",
+     "body": "Bấm Thiết kế nâng cao (nhóm THIẾT KẾ TẤM) rồi bấm vào một tấm: cửa sổ Thiết kế tấm mở ra và đọc sẵn tấm đó.\n- Trái: hình tấm, xem theo Mặt A hoặc Mặt B.\n- Phải: Tài liệu tấm, gồm kích thước, loại tấm, đường bao, rãnh và lỗ.\n- Sửa tài liệu rồi bấm Áp dụng để dựng lại tấm theo bản sửa (một bước Undo). Bấm Đọc tấm để nạp lại bản đang có trên mô hình.\nTấm giữ nguyên kích thước và độ dày khi áp dụng.",
+     "image_url": "images/6b22be8b7c8390b9202e0d2c.png"
+    }
+   ]
+  },
+  {
+   "id": "6b23298330b5d5ea3c4d135c",
+   "title": "Phụ kiện: tay nắm, chân tủ, cút nối thủ công",
+   "summary": "Gắn tay nắm nhôm định hình lên cánh, thêm chân tủ từ thư viện và tự đặt cút nối (minifix, chốt gỗ…) giữa hai tấm bất kỳ. Các nút nằm ở tab Xưởng, nhóm PHỤ KIỆN.",
+   "category": "Phụ kiện",
+   "position": 80,
+   "video_url": "",
+   "step_count": 6,
+   "cover_url": "images/6b23298330b5d5ea3c4d1356.png",
+   "steps": [
+    {
+     "title": "Tay nắm: chọn mẫu",
+     "body": "Mở tab Xưởng, bấm Tay nắm. Ô Mẫu tay nắm hiện bên cạnh bảng AIC.\n- Bấm ô Chọn mẫu và chọn một mẫu (vd 1AL20-11 – tay nắm nhôm âm cạnh cánh).\n- Bấm Áp dụng để dùng mẫu đó.\nDanh sách gồm các mẫu tay nắm trong thư viện vật thể và các profile loại tay nắm.",
+     "image_url": "images/6b23298330b5d5ea3c4d1356.png"
+    },
+    {
+     "title": "Tay nắm: bấm vào cánh",
+     "body": "Bấm vào mặt cánh hoặc mặt ngăn kéo cần gắn. Cánh được chọn viền đỏ.\nThanh trạng thái báo: Di chuột đến chỗ đặt tay nắm — nhấn để gắn. Nhấn Esc để chọn cánh khác.",
+     "image_url": "images/6b23298330b5d5ea3c4d1357.png"
+    },
+    {
+     "title": "Tay nắm: bấm chỗ đặt",
+     "body": "Rê chuột đến cạnh cánh cần đặt tay nắm rồi bấm.\n- Tay nắm profile chạy dọc suốt cạnh cánh (ở đây là cạnh giữa của cánh trái).\n- Tay nắm dạng vật thể (núm, tay kéo) được đặt đúng điểm bấm.\nLàm tương tự cho cánh phải. Nhấn Esc hoặc chọn công cụ khác để thoát.",
+     "image_url": "images/6b23298330b5d5ea3c4d1358.png"
+    },
+    {
+     "title": "Chân tủ: cần có mẫu chân trong thư viện",
+     "body": "Bấm Chân tủ. Ô Mẫu chân liệt kê các vật thể loại chân (table_leg) trong thư viện vật thể.\n- Nếu ô báo Không có mẫu: vào Thư viện, thêm hoặc tải về một mẫu chân trước.\n- Khi đã có mẫu: chọn mẫu, Áp dụng, rồi bấm vào tấm đáy – chân gắn ở mặt hướng về bạn, hoặc bấm một điểm trên tấm để đặt chân tại đó.",
+     "image_url": "images/6b23298330b5d5ea3c4d1359.png"
+    },
+    {
+     "title": "Cút nối thủ công: chọn cút nối",
+     "body": "Bấm Cút nối thủ công. Cửa sổ Chọn quy tắc cút nối mở ra.\n- Bấm một cút nối trong Bảng của tôi (vd Generic minifix 34 dowel – kiểu cạnh vào mặt).\n- Ô Đang hoạt động hiện tên cút nối đã chọn. Bấm Đóng để thao tác trên mô hình.",
+     "image_url": "images/6b23298330b5d5ea3c4d135a.png"
+    },
+    {
+     "title": "Cút nối thủ công: bấm hai tấm",
+     "body": "Bấm tấm thứ nhất (vd tấm nóc), rồi bấm tấm thứ hai chạm với nó (vd hông phải).\n- Lỗ khoan minifix và chốt gỗ được tạo trên mối nối giữa hai tấm.\n- Công cụ vẫn bật: bấm tiếp cặp tấm khác để thêm mối nối.\n- Cút nối phải hợp kiểu tiếp xúc (cạnh vào mặt, mặt áp mặt…); không hợp thì có thông báo và không khoan gì.",
+     "image_url": "images/6b23298330b5d5ea3c4d135b.png"
+    }
+   ]
+  },
+  {
+   "id": "6b23378630b5d5ea3c4d1366",
+   "title": "Vật liệu, nẹp cạnh và vân gỗ",
+   "summary": "Đổi vật liệu cho từng tấm hoặc cả tủ, dán nẹp cạnh, xoay vân, lật mặt A/B, sao chép vật liệu giữa hai tấm và dời vân. Các nút nằm ở tab Xưởng, nhóm VẬT LIỆU.",
+   "category": "Vật liệu",
+   "position": 90,
+   "video_url": "",
+   "step_count": 8,
+   "cover_url": "images/6b23378630b5d5ea3c4d135e.png",
+   "steps": [
+    {
+     "title": "Mở hộp thoại Vật liệu",
+     "body": "Ở tab Xưởng, bấm Vật liệu. Hộp thoại Vật liệu & nẹp cạnh mở bên cạnh bảng AIC.\n- Lọc theo Thương hiệu, Loại ván, Độ dày; hoặc gõ tên vào ô tìm.\n- Bấm một ô vật liệu (vd Caramel): mục Đang chọn hiện tên vật liệu.\n- Phạm vi: Tấm chọn = chỉ tấm bấm vào; Thành phần = cả hộp tủ.",
+     "image_url": "images/6b23378630b5d5ea3c4d135e.png"
+    },
+    {
+     "title": "Bấm vào tấm để đổi vật liệu",
+     "body": "Với Phạm vi = Tấm chọn, bấm vào tấm nào trong mô hình thì tấm đó đổi sang vật liệu đang chọn.\nCông cụ vẫn bật: bấm tiếp các tấm khác. Nhấn Esc để thoát.",
+     "image_url": "images/6b23378630b5d5ea3c4d135f.png"
+    },
+    {
+     "title": "Đổi vật liệu cả tủ",
+     "body": "Đổi Phạm vi sang Thành phần, chọn vật liệu khác (vd Beech) rồi bấm vào một tấm của tủ: toàn bộ hộp tủ đổi vật liệu.\nCánh và ngăn kéo là thành phần riêng nên giữ nguyên.",
+     "image_url": "images/6b23378630b5d5ea3c4d1360.png"
+    },
+    {
+     "title": "Dán nẹp cạnh",
+     "body": "Bấm tab Nẹp cạnh (hoặc nút Nẹp cạnh ở bảng AIC), chọn loại nẹp (vd Match 2mm).\n- Áp cho: Tấm / Thành phần.\n- Cạnh: Bấm cạnh = bấm đúng mặt cạnh cần dán; Cạnh nhìn thấy = bấm vào mặt tấm, các cạnh lộ ra ngoài được dán.\n- Chọn Bỏ nẹp rồi bấm để gỡ nẹp. Nút Xóa nẹp cạnh đặt thủ công trả về nẹp tự động.",
+     "image_url": "images/6b23378630b5d5ea3c4d1361.png"
+    },
+    {
+     "title": "Xoay vân gỗ",
+     "body": "Bấm Xoay vân gỗ rồi bấm vào tấm. Ô Xoay vân gỗ hiện mã chi tiết và góc hiện tại.\n- Bấm -90°, -45°, +45°, +90° để xoay nhanh.\n- Hoặc gõ góc vào Góc tùy chỉnh rồi Áp dụng. Đặt lại mặc định trả về 0°.\nGóc xoay được lưu vào tủ, dựng lại tủ vẫn giữ.",
+     "image_url": "images/6b23378630b5d5ea3c4d1362.png"
+    },
+    {
+     "title": "Lật bề mặt A/B",
+     "body": "Bấm Lật bề mặt rồi bấm vào tấm: tấm đổi mặt nào hướng ra ngoài (dùng cho ván hai mặt khác màu hoặc mặt có vân).\nBấm lần nữa để trả về mặc định. Thanh trạng thái báo kết quả.",
+     "image_url": "images/6b23378630b5d5ea3c4d1363.png"
+    },
+    {
+     "title": "Sao chép vật liệu",
+     "body": "Bấm Sao chép vật liệu.\n1. Bấm tấm mẫu (tấm có vật liệu muốn lấy).\n2. Bấm tấm nhận: tấm nhận đổi sang cùng vật liệu.\nBấm tiếp các tấm khác để dán cùng vật liệu.",
+     "image_url": "images/6b23378630b5d5ea3c4d1364.png"
+    },
+    {
+     "title": "Di chuyển vân",
+     "body": "Bấm Di chuyển vân, rồi kéo chuột trên mặt tấm để dời hình vân (chỉnh chỗ mắt gỗ, đường vân cho đẹp).\nCông cụ chỉ có tác dụng với vật liệu có ảnh vân; màu trơn không đổi gì.",
+     "image_url": "images/6b23378630b5d5ea3c4d1365.png"
+    }
+   ]
+  },
+  {
+   "id": "6b2337c330b5d5ea3c4d136c",
+   "title": "Ẩn, hiện tấm và bảng Thuộc tính",
+   "summary": "Bốn nút luôn có ở đầu bảng AIC: Thuộc tính, Ẩn, Hiện, Thư viện. Bài này hướng dẫn ẩn tấm để nhìn vào trong tủ, hiện lại, và sửa kích thước tủ bằng bảng Thuộc tính.",
+   "category": "Công cụ chung",
+   "position": 100,
+   "video_url": "",
+   "step_count": 4,
+   "cover_url": "images/6b2337c330b5d5ea3c4d1368.png",
+   "steps": [
+    {
+     "title": "Ẩn tấm để nhìn vào trong",
+     "body": "Bấm nút Ẩn ở đầu bảng AIC, rồi bấm vào tấm cần ẩn (cánh, hông, hậu…).\nTấm ẩn đi để nhìn và thao tác bên trong tủ. Bấm tiếp để ẩn thêm tấm khác; Esc để thoát.",
+     "image_url": "images/6b2337c330b5d5ea3c4d1368.png"
+    },
+    {
+     "title": "Hiện lại các tấm đã ẩn",
+     "body": "Chọn tủ (bấm vào tủ bằng công cụ Chọn của SketchUp), rồi bấm Hiện: mọi tấm đã ẩn trong tủ hiện lại.\nNếu chưa chọn tủ, thanh trạng thái nhắc: Hiện tấm - Chọn một hộp trước.",
+     "image_url": "images/6b2337c330b5d5ea3c4d1369.png"
+    },
+    {
+     "title": "Mở bảng Thuộc tính",
+     "body": "Bấm Thuộc tính. Bảng hiện cách bấm:\n- Bấm hộp tủ → thuộc tính hộp.\n- Bấm ngăn kéo / cửa / filler → thuộc tính của nó.\n- Bấm tấm → thuộc tính tấm.\n- Ctrl+bấm hộp → tấm bên trong; Shift+bấm cánh → chọn nhiều cánh.",
+     "image_url": "images/6b2337c330b5d5ea3c4d136a.png"
+    },
+    {
+     "title": "Sửa kích thước tủ",
+     "body": "Bấm vào tủ: bảng hiện tên, loại tủ và các tab Kích thước, Khung & hậu, Cút nối, Vật liệu & nẹp, Nội thất, Phụ kiện, Khác.\nỞ tab Kích thước, sửa R (rộng), C (cao), S (sâu) rồi bấm Áp dụng: tủ dựng lại theo cỡ mới, cánh và tấm bên trong tự co giãn theo.",
+     "image_url": "images/6b2337c330b5d5ea3c4d136b.png"
+    }
+   ]
+  },
+  {
+   "id": "6b23384c30b5d5ea3c4d1375",
+   "title": "Thư viện mẫu và tài khoản đám mây",
+   "summary": "Đăng nhập tài khoản AICNC, chọn máy chủ, lưu tủ đã thiết kế vào thư viện và lấy lại để đặt vào bản vẽ khác.",
+   "category": "Thư viện",
+   "position": 110,
+   "video_url": "",
+   "step_count": 6,
+   "cover_url": "images/6b23384c30b5d5ea3c4d136f.png",
+   "steps": [
+    {
+     "title": "Tài khoản và máy chủ",
+     "body": "Bấm tên tài khoản ở góc trên bảng AIC để mở cửa sổ Tài khoản Cabinet: tên, email, gói (Thường/…), nút Đăng xuất.\nỞ chân cửa sổ, mục Máy chủ chọn nơi lưu thư viện: Máy này (local) hoặc máy chủ cabinet.aicnc.click. Chưa đăng nhập thì cửa sổ hiện nút Đăng nhập bằng tài khoản AICNC.",
+     "image_url": "images/6b23384c30b5d5ea3c4d136f.png"
+    },
+    {
+     "title": "Mở Thư viện",
+     "body": "Bấm Thư viện ở đầu bảng AIC. Cửa sổ Thư viện có:\n- Cột trái: Cá nhân (mẫu của bạn), Hệ thống (mẫu có sẵn), Cộng đồng (mẫu người khác chia sẻ).\n- Ô tìm và sắp xếp (Tên A-Z…).\n- S / M / L: cỡ ảnh xem trước.",
+     "image_url": "images/6b23384c30b5d5ea3c4d1370.png"
+    },
+    {
+     "title": "Lưu tủ vào thư viện",
+     "body": "Chọn tủ (hoặc nhiều tủ) trong mô hình, rồi bấm Lưu lựa chọn.\n- Tên: tên mẫu.\n- Nhóm: gõ nhóm mới hoặc chọn nhóm có sẵn (Tủ bếp dưới, Tủ áo…).\n- Mô tả: ghi chú tùy ý.\n- Lưu vào: Cá nhân (chỉ mình bạn) hoặc chia sẻ cộng đồng.\nBấm Lưu. Chọn nhiều tủ thì cả cụm được lưu thành một mẫu.",
+     "image_url": "images/6b23384c30b5d5ea3c4d1371.png"
+    },
+    {
+     "title": "Mẫu mới trong thư viện",
+     "body": "Mẫu vừa lưu hiện trong danh sách, kèm nhóm của nó. Bấm các nút nhóm phía trên để lọc.\nNhập JSON / Xuất JSON: chuyển mẫu sang máy khác. Hoàn tác nạp: bỏ lần nạp gần nhất.",
+     "image_url": "images/6b23384c30b5d5ea3c4d1372.png"
+    },
+    {
+     "title": "Đặt mẫu vào bản vẽ",
+     "body": "Bấm một mẫu: cửa sổ Thư viện đóng lại và mẫu gắn theo con trỏ. Bấm vào vị trí trên sàn (hoặc sát tủ khác để bắt dính) để đặt.\nTủ đặt vào vẫn là tủ AIC đầy đủ: sửa kích thước, vật liệu, cánh… như tủ dựng mới.",
+     "image_url": "images/6b23384c30b5d5ea3c4d1373.png"
+    },
+    {
+     "title": "Cài đặt thư viện và ngôn ngữ",
+     "body": "Tab Cài đặt (dưới cùng bên trái):\n- Thư viện hình / Thư viện vật liệu: quản lý hình mẫu và danh sách vật liệu.\n- Cài đặt chính, Cút nối & phụ kiện: thông số mặc định.\n- Ngôn ngữ: Tiếng Việt / English.\n- Kiểm tra cập nhật: xem có bản plugin mới.",
+     "image_url": "images/6b23384c30b5d5ea3c4d1374.png"
+    }
+   ]
+  },
+  {
+   "id": "6b2338b830b5d5ea3c4d137b",
+   "title": "Hiển thị: mở cánh, dấu dựng hình, xem lắp ráp, kích thước",
+   "summary": "Tab Hiển thị giúp kiểm tra tủ trước khi xuất: mở thử cánh/ngăn kéo, xem hướng mở cánh, tách rời từng tấm để xem lắp ráp và tự ghi kích thước tổng.",
+   "category": "Hiển thị",
+   "position": 120,
+   "video_url": "",
+   "step_count": 4,
+   "cover_url": "images/6b2338b830b5d5ea3c4d1377.png",
+   "steps": [
+    {
+     "title": "Mở thử cánh và ngăn kéo",
+     "body": "Ở tab Hiển thị, bấm Mở cửa / ngăn kéo rồi bấm vào cánh hoặc mặt ngăn kéo: cánh xoay mở, ngăn kéo kéo ra. Bấm lần nữa để đóng lại.\nDùng để kiểm tra cánh có va vào tủ bên cạnh hay không.",
+     "image_url": "images/6b2338b830b5d5ea3c4d1377.png"
+    },
+    {
+     "title": "Dấu dựng hình",
+     "body": "Chọn tủ trước, rồi bấm Dấu dựng hình: trên cánh hiện đường nét đứt chỉ hướng mở (đỉnh tam giác ở phía bản lề), ngăn kéo hiện dấu chéo.\nBấm lần nữa để tắt. Chưa chọn tủ thì thanh trạng thái nhắc: Chọn tủ trước, rồi bật/tắt dấu dựng hình.",
+     "image_url": "images/6b2338b830b5d5ea3c4d1378.png"
+    },
+    {
+     "title": "Xem lắp ráp (tách rời tấm)",
+     "body": "Bấm Xem lắp ráp rồi bấm vào một tủ. Cửa sổ Xem lắp ráp liệt kê mọi chi tiết kèm số thứ tự (#1, #2…) và mã tấm.\n- Kéo Mức tách rời: các tấm bung ra khỏi tủ để thấy cách ghép.\n- Hiện số: bật/tắt nhãn số trên mô hình; tích ô từng chi tiết để làm nổi.\n- Sửa tên chi tiết ngay trong danh sách; Đánh số lại để đánh số theo thứ tự mới.\n- Đặt lại: ráp tủ về như cũ.",
+     "image_url": "images/6b2338b830b5d5ea3c4d1379.png"
+    },
+    {
+     "title": "Kích thước tự động",
+     "body": "Chọn một hoặc nhiều tủ rồi bấm Kích thước tự động: plugin vẽ kích thước rộng, sâu, cao cho mỗi tủ. Thanh trạng thái báo Đã thêm kích thước cho N tủ.\nTrải tấm cong (cùng nhóm) dùng cho tấm bo cong: bấm vào tấm cong để trải phẳng ra xem kích thước cắt.",
+     "image_url": "images/6b2338b830b5d5ea3c4d137a.png"
+    }
+   ]
+  },
+  {
+   "id": "6b23398330b5d5ea3c4d1381",
+   "title": "Xuất: tổng hợp chi tiết, CSV/JSON và gửi lên GCODE AIC",
+   "summary": "Tab Xuất gom mọi đầu ra cho xưởng: bảng tổng hợp chi tiết, file CSV/JSON để cắt, và nhóm GCODE AIC gắn liên kết, lỗ khoan, chiều vân rồi đẩy bản vẽ lên AICNC.",
+   "category": "Xuất",
+   "position": 130,
+   "video_url": "",
+   "step_count": 4,
+   "cover_url": "images/6b23398330b5d5ea3c4d137d.png",
+   "steps": [
+    {
+     "title": "Tab Xuất",
+     "body": "Bấm Xuất ở cột trái. Có hai nhóm:\n- GCODE AIC: chuẩn bị và gửi bản vẽ lên hệ thống CNC AICNC.\n- XUẤT CỤC BỘ: lưu file ngay trên máy.\nLưu ý trong khung xám: gắn liên kết sau khi đã chốt thiết kế; sửa tủ xong phải gắn lại.",
+     "image_url": "images/6b23398330b5d5ea3c4d137d.png"
+    },
+    {
+     "title": "Tổng hợp chi tiết",
+     "body": "Chọn tủ (không chọn gì = cả bản vẽ) rồi bấm Tổng hợp chi tiết. Bảng liệt kê từng tấm: mã, tên, nhóm theo tủ, dài × rộng × dày, ván, lõi, bề mặt A/B, nẹp từng cạnh (T R B L sáng màu = có nẹp), số lỗ khoan/rãnh.\n- Nhấp đúp một hàng để làm nổi tấm đó trong SketchUp.\n- Sửa mô hình xong bấm Làm mới.\n- Bấm tiêu đề cột để sắp xếp.",
+     "image_url": "images/6b23398330b5d5ea3c4d137e.png"
+    },
+    {
+     "title": "Xuất CSV, JSON, in nhãn",
+     "body": "Ở nhóm XUẤT CỤC BỘ (hoặc chân bảng Tổng hợp):\n- Xuất CSV: danh sách cắt mở bằng Excel.\n- Xuất JSON: dữ liệu đầy đủ (kích thước, vật liệu, nẹp, khoan) cho phần mềm tối ưu cắt/CNC.\n- In nhãn (PDF): in tem dán tấm; nút sáng khi có máy in nhãn được cấu hình.\nMỗi nút mở hộp thoại chọn nơi lưu file.",
+     "image_url": "images/6b23398330b5d5ea3c4d137f.png"
+    },
+    {
+     "title": "GCODE AIC: gắn liên kết và gửi đi",
+     "body": "Bấm một nút trong nhóm GCODE AIC, lần đầu plugin mở cửa sổ Đăng nhập AICNC (tài khoản gcode.aicnc.click, hoặc Đăng nhập với Google).\nSau khi đăng nhập:\n- Gắn liên kết tự động / tay: gắn chốt, cam vào các mối ghép.\n- Lỗ khoan tùy biến, Đường dao tùy biến: thêm khoan, phay riêng.\n- Chỉ định cánh, Chiều vân, Gắn ID: đánh dấu cho xưởng.\n- Đẩy lên AICNC: gửi bản vẽ lên tài khoản để sinh G-code.",
+     "image_url": "images/6b23398330b5d5ea3c4d1380.png"
+    }
+   ]
+  }
+ ],
+ "videos": []
+}

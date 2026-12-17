@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="help-data" content="data/help.json">
+  <meta name="help-detail" content="data/guides">
+  <meta name="help-page" content="huong-dan.html">
+  <meta name="health" content="none">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIC Cabinet Pro · Máy chủ thư viện</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/home.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28"><span>AIC Cabinet Pro</span></a>
+    <nav class="menu" aria-label="Menu chính">
+      <a href="index.html" aria-current="page">Trang chủ</a>
+      <a href="huong-dan.html" data-help-link>Hướng dẫn</a>
+      <a href="huong-dan.html#video" data-help-link="video">Video</a>
+      <a href="https://aicnc.click" rel="noopener">AICNC.CLICK</a>
+    </nav>
+    <span class="status" id="status" data-state="checking">Đang kiểm tra máy chủ…</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Plugin SketchUp · Tủ gỗ công nghiệp</p>
+      <h1>Máy chủ thư viện cho AIC Cabinet Pro</h1>
+      <p class="lead">Lưu tủ và cụm chi tiết lên đám mây, dùng chung với xưởng, xem hướng dẫn từng bước ngay trong plugin.</p>
+      <div class="actions">
+        <a class="btn primary" href="huong-dan.html" data-help-link>Xem hướng dẫn</a>
+        <a class="btn" href="https://aicnc.click" rel="noopener">AICNC.CLICK</a>
+      </div>
+    </section>
+
+    <section class="guides" id="guides" aria-labelledby="guides-h" hidden>
+      <div class="section-head">
+        <h2 id="guides-h">Hướng dẫn từng bước</h2>
+        <a href="huong-dan.html" data-help-link>Tất cả hướng dẫn →</a>
+      </div>
+      <div class="guide-grid" id="guide-grid"></div>
+    </section>
+
+    <section class="guides" id="videos" aria-labelledby="videos-h" hidden>
+      <div class="section-head">
+        <h2 id="videos-h">Video</h2>
+        <a href="huong-dan.html#video" data-help-link="video">Tất cả video →</a>
+      </div>
+      <div class="guide-grid" id="video-grid"></div>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h2>Thư viện</h2>
+        <p>Ba ngăn: <b>Cá nhân</b> cho riêng bạn, <b>Cộng đồng</b> cho mọi tài khoản, <b>Hệ thống</b> do quản trị biên soạn. Mỗi mẫu có nhóm và ảnh thu nhỏ.</p>
+      </article>
+      <article class="card">
+        <h2>Chia sẻ</h2>
+        <p>Chia sẻ cho mọi người, hoặc gắn tên từng tài khoản; người được mời đồng ý thì mẫu hiện trong thư viện của họ để dùng hoặc nhân bản.</p>
+      </article>
+      <article class="card">
+        <h2>Hướng dẫn</h2>
+        <p>Video và bài hướng dẫn từng bước có ảnh chụp, xem ngay trên trang <a href="huong-dan.html" data-help-link>Hướng dẫn</a> hoặc ở tab Trợ giúp của plugin.</p>
+      </article>
+      <article class="card">
+        <h2>Tài khoản AICNC</h2>
+        <p>Đăng nhập bằng tài khoản AICNC.CLICK; hạng VIP và thông số xưởng đi theo tài khoản.</p>
+      </article>
+    </section>
+
+    <section class="connect">
+      <h2>Kết nối plugin</h2>
+      <ol>
+        <li>Cài plugin AIC Cabinet Pro vào SketchUp. Ô <b>Máy chủ</b> ở cuối cửa sổ Tài khoản chọn sẵn <code>cabinet.aicnc.click</code>; chọn <b>Máy này (local)</b> khi chạy máy chủ trên chính máy mình.</li>
+        <li>Bấm vào tên tài khoản trên thanh AIC Cabinet và đăng nhập.</li>
+        <li>Mở Thư viện để lưu tủ lên máy chủ hoặc tải mẫu về.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="foot">© AICNC.CLICK · AIC Cabinet Pro</footer>
+  <script src="assets/home.js"></script>
+</body>
+</html>
