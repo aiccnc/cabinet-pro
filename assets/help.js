@@ -145,7 +145,9 @@
   const showVideos = () => {
     current = null;
     document.title = 'Video · AIC Cabinet Pro';
-    fill(main, ...(data.videos.length ? videoSection() : [el('p', { class: 'loading', text: 'Chưa có video.' })]));
+    fill(main, ...(data.videos.length ? videoSection() : [
+      el('p', { class: 'loading' }, 'Chưa có video. Xem ', el('a', { href: '#' }, 'các bài hướng dẫn từng bước'), '.'),
+    ]));
   };
 
   const loadGuide = async (id) => {
@@ -193,7 +195,16 @@
           : el('a', { class: 'btn primary', href: '#' }, 'Xong · Bài khác')),
       el('p', { class: 'hint' }, 'Phím ', el('kbd', { text: '←' }), ' ', el('kbd', { text: '→' }), ' để chuyển bước')) : el('p', { class: 'loading', text: 'Bài này chưa có bước nào.' });
 
-    fill(main, 
+    // Keep the old screenshot's height until the new one loads, so the page
+    // does not shrink and jump under the reader's finger (phones).
+    const oldShot = main.querySelector('.step .shot');
+    const holdH = !firstView && oldShot ? oldShot.offsetHeight : 0;
+    if (holdH && shot.tagName === 'FIGURE') {
+      shot.style.minHeight = `${holdH}px`;
+      shot.querySelector('img').addEventListener('load', () => { shot.style.minHeight = ''; }, { once: true });
+    }
+
+    fill(main,
       el('p', { class: 'crumb', text: guide.category || 'Hướng dẫn' }),
       el('h1', { text: guide.title }),
       guide.summary ? el('p', { class: 'summary', text: guide.summary }) : null,
@@ -204,8 +215,25 @@
     // Preload the next screenshot so "Bước tiếp" feels instant.
     const next = steps[index + 1];
     if (next?.image_url) new Image().src = next.image_url;
-    if (firstView) main.focus({ preventScroll: true });
-    if (firstView || window.scrollY > main.offsetTop) window.scrollTo({ top: 0 });
+    if (firstView) {
+      main.focus({ preventScroll: true });
+      window.scrollTo({ top: 0 });
+    } else {
+      // Next / previous step: stay on the step. Only when its top has gone
+      // above the screen, bring the new screenshot's top back into view.
+      const section = main.querySelector('section.step');
+      if (section && section.getBoundingClientRect().top < 0) section.scrollIntoView({ block: 'start' });
+    }
+  };
+
+  // The header menu marks Video on #video, Hướng dẫn everywhere else.
+  const markMenu = (onVideo) => {
+    document.querySelectorAll('.menu a').forEach((a) => {
+      const href = a.getAttribute('href') || '';
+      const isVideo = href.endsWith('#video');
+      const isGuides = !isVideo && /huong-dan/.test(href);
+      if (isVideo || isGuides) a.setAttribute('aria-current', (isVideo === onVideo) ? 'page' : 'false');
+    });
   };
 
   // ── routing: #<guide>/<step>, #video, or the overview ──
@@ -217,6 +245,7 @@
       await showGuide(id, (parseInt(n, 10) || 1) - 1);
     } else showOverview();
     renderToc();
+    markMenu(hash === 'video');
   };
 
   // ── zoomed screenshot ──

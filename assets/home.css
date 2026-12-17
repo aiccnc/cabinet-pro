@@ -11,6 +11,9 @@
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
+/* Phones must not enlarge some blocks' text on their own (font boosting,
+   landscape zoom): the enlarged lines overran their fixed line heights. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   min-height: 100vh; display: flex; flex-direction: column;
   background:
@@ -36,7 +39,7 @@ main { flex: 1; width: 100%; max-width: 1080px; margin: 0 auto; padding: clamp(4
 
 .hero { max-width: 720px; }
 .eyebrow { margin: 0 0 14px; color: var(--primary); font: 600 12.5px var(--mono); text-transform: uppercase; letter-spacing: .08em; }
-h1 { margin: 0 0 18px; font-size: clamp(32px, 2rem + 2.4vw, 54px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em; }
+h1 { margin: 0 0 18px; font-size: clamp(32px, 2rem + 2.4vw, 54px); line-height: 1.22; font-weight: 700; letter-spacing: -.01em; }
 .lead { margin: 0 0 30px; font-size: 17px; color: var(--ink-2); max-width: 58ch; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {
@@ -111,5 +114,10 @@ h1 { margin: 0 0 18px; font-size: clamp(32px, 2rem + 2.4vw, 54px); line-height: 
 @media (max-width: 640px) {
   .menu { order: 3; width: 100%; margin: 6px 0 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .menu a { white-space: nowrap; }
+}
+/* Phones: the four menu links fit on one line instead of being cut off. */
+@media (max-width: 420px) {
+  .menu { gap: 0; }
+  .menu a { padding: 7px 8px; font-size: 13.5px; }
 }
 @media (prefers-reduced-motion: reduce) { .hcard, .menu a { transition: none; } .hcard:hover { transform: none; } }
